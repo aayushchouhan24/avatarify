@@ -1,0 +1,28 @@
+{
+  "name": "avatarify",
+  "version": "0.0.1",
+  "description": "A library for avatar generation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aayushchouhan24/avatarify.git"
+  },
+  "keywords": [
+    "ts",
+    "typescript",
+    "ts-node"
+  ],
+  "author": "Aayush Chouhan",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/aayushchouhan24/avatarify/issues"
+  },
+  "homepage": "https://github.com/aayushchouhan24/avatarify#readme",
+  "dependencies": {
+    "typescript": "^3.4.3"
+  }
+}
